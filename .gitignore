@@ -1,0 +1,51 @@
+# ===== 密钥与凭据：绝不上传 =====
+fish_key.txt
+*key*.txt
+*secret*
+*token*
+*credential*
+*.env
+.env*
+*.pem
+*.p12
+
+# ===== WorkBuddy 内部数据：决策过程 / 工作日志 / 临时文件 =====
+.workbuddy/
+**/.workbuddy/
+*.log
+
+# ===== 大体积临时产物与第三方整合包 =====
+gpt_sovits/
+venv_clone*/
+venv*/
+.venv/
+_audio/
+_audio_*/
+_audio*/
+_preview/
+_demo_preview/
+_wy3a_preview/
+_check_wy3a/
+voice_samples/
+*.7z
+*.tar
+*.wav
+*.mp3
+silent*.mp4
+*_hybrid.mp4
+*_nailong.mp4
+*_silent.mp4
+
+# ===== 提交包与分发包（用 GitHub Releases 附件，不进 git 历史）=====
+*.zip
+*.pdf
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===== 系统 =====
+Thumbs.db
+.DS_Store

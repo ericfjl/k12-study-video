@@ -1,0 +1,27 @@
+# 在先公开存证清单 / SHA-256 指纹
+# 生成时间 UTC   : 2026-12-07T11:27:34Z
+# 生成时间 LOCAL : 2026-12-07 19:27:35 +0800
+# 用途: 记录本作品在此时点已存在的文件集合; 建议随首次 commit 一并提交,
+#       并把本文件的 commit hash 或本清单内容同步到带第三方时间戳的位置(邮件/Gist/TSA)。
+
+## 一、本仓库文件
+4ba43d0cc21b6d3a445d22d292becf8581a7842053f1fb07f0267d347e4efb74       719  .gitignore
+42d9140593b9fabda86544b35f0e4dac0b403bce5cd2a5c86327f50b231beafb      3420  README.md
+07334f4e478cfc3449d57915020245b311e70d6941324d50166df1bf798ac6ef      7255  竞品调研报告.md
+2a457f635bb6c9e9ee531aaf9803b6d3765c88b47de46b0c835c8df7f5edc219      3528  k12-study-video/README.md
+c6c864046dfe4ea07804ceb633d290c644a4c0f26b685e8df0bf4049d872b3a9      4654  k12-study-video/SKILL.md
+a2abdf0b6997717298a81668e74dfb513b613dfcd0c0b934727ce4b88894190c       378  k12-study-video/assets/template_chinese.tsv
+d89f761b525d2c05872606cb8dd42f35abd36e51cc31ba2a0527250722152713       514  k12-study-video/assets/template_english.tsv
+4db88692427dd666fb6b6cd057f43c9b1f76ee2552e257975138acccf6f0db8d       671  k12-study-video/assets/template_math.tsv
+1b8fe66b0be83493200692fcca29d5e0017c3660ce24c28f3f461cde2d58466a       603  k12-study-video/assets/template_poem.tsv
+7ee490aabf7ba8c7d0cfe520b16877c242e116c714d2a6f7d0d057af944d77cf      3217  k12-study-video/references/data-format.md
+b933c221146120c49177f0f1d3f84b388e505fb18af750c858811ed3153660b0      2668  k12-study-video/references/setup.md
+dfae4bf64d29d7ab25bdfa2b60d8c37b509155e6da83adb2af6a6b20555f6430     18699  k12-study-video/scripts/make_video.py
+967d23b30e03c2d3cae1c5681c2eba228bc8e896feace04e0771e1951a379dd4    336665  preview/整表高亮_231词.png
+d870a9a36e5b5628c24d201e9f8cbcb5c4b36c32df103b9f33474643a9f4a4c5    134071  preview/睡前单词总纲.png
+2926ccf7d8bd8e9ae347dccaf09740ae9458d0d9046956860969aa923e85ed8f     13352  wordlists/义务教育英语课标_505词.txt
+884c0aaa6f5156d325aa0366726b78cbabd5442c575f9dca30a4947ada90553c      7191  wordlists/外研版三起三上_231词.txt
+
+## 二、比赛提交包（不入库，仅记录指纹）
+e69c956b5797d3c8d48f04a3514b79be6cc45fd1a53400672bea80bef7dbc7a2  36874339  B-晚安词表-方吉良.zip
+2d6d964eda013dca6b72dc1492a566366f734b1ecc19b2c904c99497cac401c4   1511762  01_作品介绍一页纸.pdf

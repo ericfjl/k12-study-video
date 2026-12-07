@@ -1,0 +1,252 @@
+# 外研版（三年级起点）三年级上册 单词表 —— 现行新版（2024课标版，Unit 1-6）
+# 来源：教习网英语朗读词表（yyld.51jiaoxi.com），与课本核对
+# 整理日期：2026-12-07
+# 格式：英文<TAB>音标<TAB>中文（英式发音，手写图片词优先采用原笔记音标）；以 # 开头的行为单元标题或说明（做视频读取时可跳过）
+# 说明：本版为 2024 年新课标启用后的现行教材词表，共231词；音标取自课标505词表，缺项按英式发音补齐；手写图片已合并去重。如需旧版 Module 1-10 词表，见 waiyan_3a_classic.txt
+
+# Welcome to school
+welcome	ˈwelkəm	欢迎
+to	tuː	（用于动词、名词或形容词后，使意思完整）；向，到，往
+school	skuːl	学校
+hi	haɪ	嘿，喂，你好
+I	aɪ	我
+be (am, is, are)	biː (æm, ɪz, ɑː(r))	是
+what	wɒt	什么
+your	jɔː(r)	你的；你们的
+name	neɪm	名字
+hello	həˈləʊ	喂，哈啰，你好
+my	maɪ	我的
+goodbye	gʊdˈbaɪ	再见
+have	hæv	有，拥有
+a (an)	ə	一（个）
+nice	naɪs	令人愉快的
+day	deɪ	一天
+good	gʊd	好的
+morning	ˈmɔːnɪŋ	早晨，上午
+Ms	mɪz	女士
+stand	stænd	站立
+stand up	stænd ʌp	站起来
+sit	sɪt	坐
+sit down	sɪt daʊn	坐下
+open	ˈəʊpən	打开
+book	bʊk	书
+close	kləʊz	合上
+point	pɔɪnt	指
+say	seɪ	说
+read	riːd	阅读
+listen	ˈlɪsn	听
+write	raɪt	写
+
+# Unit 1 Let's be friends!
+let's = let us	lets	让我们
+friend	frend	朋友
+meet	miːt	认识，结识
+you	juː	你；你们
+play	pleɪ	玩，玩耍
+happy	ˈhæpi	高兴的，快乐的
+new	njuː	新的
+do	də; duː	（构成疑问句或否定句）；做
+they	ðeɪ	他们
+everyone	ˈevriwʌn	每个人，人人
+nine	naɪn	九
+she	ʃiː	她
+too	tuː	也
+we	wiː	我们
+from	frɒm	从
+the	ðə	（用于表示正在谈论一个已经提到过、已经知道，或是唯一存在的人或物）
+twin	twɪn	双胞胎中的一个
+he	hiː	他
+come	kʌm	来；来到
+and	ənd	然后，接着；和
+oh	əʊ	噢
+no	nəʊ	不，不行
+help	help	帮助，帮忙
+here	hɪə	在这里
+here you are	hɪə(r) juː ɑː(r)	给你
+thank	θæŋk	感谢，向……表示谢意
+together	təˈɡeðə(r)	一起，一块儿
+OK	əʊˈkeɪ	行，可以
+great	greɪt	极棒的，极好的
+age	eɪdʒ	年龄
+song	sɒŋ	歌曲
+dear	dɪə	亲爱的
+sing	sɪŋ	唱，歌唱
+now	naʊ	现在
+know	nəʊ	认识；知道，了解
+our	ˈaʊə	我们的
+everybody	ˈevribɒdi	每个人，人人
+with	wɪð	和……一起
+me	miː	我
+
+# Unit 2 My school things
+thing	θɪŋ	东西
+pack	pæk	收拾好
+pen	pen	钢笔
+pencil	ˈpensl	铅笔
+pencil case	ˈpensl keɪs	笔袋；铅笔盒
+bag	bæg	袋；包
+for	fɔː	为了
+ruler	ˈruːlə(r)	尺子，直尺
+eraser	ɪˈreɪzə(r)	橡皮
+this	ðɪs	这，这个
+in	ɪn	在……里
+schoolbag	ˈskuːlbæg	书包
+it	ɪt	它
+not	nɒt	不，不是
+that	ðæt	那，那个
+yes	jes	是，对
+guess	ges	猜，猜测
+find	faɪnd	发现，找到
+lost and found	lɒst ənd faʊnd	失物招领
+bye	baɪ	再见，拜拜
+kid	kɪd	小孩，儿童
+take care of sb / sth	teɪk keə(r) əv	照看（照料）某人/某物
+there	ðeə	在那里
+please	pliːz	请
+back	bæk	回到原处
+come back	kʌm bæk	回来
+look	lʊk	看，瞧，望
+look at sb / sth	lʊk æt	看某人/某物
+
+# Unit 3 It's a colourful world!
+colourful	ˈkʌləfl	颜色鲜艳的，色彩丰富的
+world	wɜːld	世界
+hooray	huːˈreɪ	好哇
+umbrella	ʌmˈbrelə	伞；雨伞
+clothes	kləʊðz	衣服
+red	red	红色（的）
+pink	pɪŋk	粉红色（的）
+green	griːn	绿色（的）
+yellow	ˈjeləʊ	黄色（的）
+orange	ˈɒrɪndʒ	橙色（的）
+blue	bluː	蓝色（的）
+purple	ˈpɜːpl	紫色（的）
+rainbow	ˈreɪnbəʊ	彩虹
+want	wɒnt	想要
+balloon	bəˈluːn	气球
+colour	ˈkʌlə(r)	颜色
+can	kæn	能，会
+see	siː	看见，看到
+right	raɪt	正确的，对的
+first	fɜːst	第一的
+magical	ˈmædʒɪkl	神奇的；有魔力的
+fun	fʌn	有趣的，逗乐的
+black	blæk	黑色（的）
+so	səʊ	这么，如此
+many	ˈmeni	许多；大量
+picture	ˈpɪktʃə(r)	画，图画
+today	təˈdeɪ	今天
+paint	peɪnt	画，作画
+
+# Unit 4 Fun with numbers
+number	ˈnʌmbə(r)	数，数字
+count	kaʊnt	数数
+how	haʊ	多少；怎样，如何
+bird	bɜːd	鸟
+one	wʌn	一
+two	tuː	二
+three	θriː	三
+four	fɔː(r)	四
+five	faɪv	五
+six	sɪks	六
+seven	ˈsevn	七
+eight	eɪt	八
+ten	ten	十
+eleven	ɪˈlevn	十一
+twelve	twelv	十二
+rope	rəʊp	绳
+who	huː	谁，什么人
+make	meɪk	制作
+Chinese knot	ˌtʃaɪˈniːz nɒt	中国结
+beautiful	ˈbjuːtɪfl	美丽的
+only	ˈəʊnli	仅仅
+show	ʃəʊ	给……看
+baby	ˈbeɪbi	幼崽；雏鸟
+cheep	tʃiːp	吱吱（或唧唧）的叫声
+egg	eg	蛋
+hungry	ˈhʌŋgri	饥饿的
+around	əˈraʊnd	环绕，在……周围
+us	ʌs	我们
+all	ɔːl	全部，所有
+all around	ɔːl əˈraʊnd	处处，到处
+big	bɪg	大的
+little	ˈlɪtl	小的
+everywhere	ˈevriweə(r)	在各个地方；处处
+
+# Unit 5 We're family
+family	ˈfæməli	家庭；家人
+dad (father)	dæd (ˈfɑːðə(r))	爸爸
+mum (mother)	mʌm (ˈmʌðə(r))	妈妈
+brother	ˈbrʌðə(r)	哥哥；弟弟
+sister	ˈsɪstə(r)	姐姐；妹妹
+grandpa (grandfather)	ˈɡrænpɑː (ˈɡrɑːnfɑːðə(r))	祖父；外祖父
+grandma (grandmother)	ˈɡrænmɑː (ˈɡrɑːnmʌðə(r))	祖母；外祖母
+but	bʌt	但是，然而
+people	ˈpiːpl	人；人们
+story	ˈstɔːri	故事
+cap	kæp	帽子
+worry	ˈwʌri	担心
+on	ɒn	在……上面
+come on	kʌm ɒn	快点；加油
+photo	ˈfəʊtəʊ	照片，相片
+love	lʌv	爱，关爱
+daddy	ˈdædi	爸爸
+mummy	ˈmʌmi	妈妈
+where	weə(r)	在哪里
+dog	dɒg	狗
+box	bɒks	盒；箱
+
+# Unit 6 My sweet home
+sweet	swiːt	甜蜜的
+home	həʊm	家
+game	geɪm	游戏
+room	rʊm	房间
+living room	ˈlɪvɪŋ ruːm	客厅
+bedroom	ˈbedruːm	卧室
+bathroom	ˈbɑːθruːm	浴室，卫生间
+kitchen	ˈkɪtʃɪn	厨房
+dining room	ˌdaɪnɪŋ ruːm	餐厅
+door	dɔː(r)	门
+chair	tʃeə(r)	椅子
+think	θɪŋk	想，认为
+under	ˈʌndə(r)	在……下面；在……底下
+bed	bed	床
+toy	tɔɪ	玩具
+miaow	miˈaʊ	咪，喵（猫叫声）
+table	ˈteɪbl	桌子
+cat	kæt	猫
+ball	bɔːl	球
+their	ðeə	他们的
+apple	ˈæpl	苹果
+share	ʃeə(r)	共用；分享
+put	pʊt	放
+cooking	ˈkʊkɪŋ	做饭
+sun	sʌn	太阳
+like	laɪk	喜欢
+run	rʌn	跑
+lucky	ˈlʌki	幸运的
+
+# 补充：手写笔记单词（来自三张图片，已去重；egg 与原 Unit 4 重复未重复收录，mouth 图片内重复合并为一条）
+lip	lɪp	嘴唇
+face	feɪs	脸
+arm	ɑːm	手臂
+hand	hænd	手
+finger	ˈfɪŋɡə(r)	手指
+cake	keɪk	蛋糕
+bulb	bʌlb	灯泡
+light	laɪt	灯
+night	naɪt	晚上
+bad	bæd	坏的
+bad egg	bæd eɡ	坏蛋
+milk tea	mɪlk tiː	奶茶
+tie	taɪ	领带
+mouth	maʊθ	嘴巴
+music	ˈmjuːzɪk	音乐
+hair	heə(r)	头发
+eye	aɪ	眼睛
+note	nəʊt	笔记
+nose	nəʊz	鼻子
+mouse	maʊs	老鼠
+tongue	tʌŋ	舌头
+language	ˈlæŋɡwɪdʒ	语言
+ear	ɪə(r)	耳朵
